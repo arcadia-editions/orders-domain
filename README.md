@@ -1,5 +1,10 @@
 # orders-domain
 
+> [!IMPORTANT]
+> **The application was not built from the new specs.** This repository is one of them, and its first version is the tag `spec/2026-12`.
+>
+> `orders-checkout-service-java` was built from `orders-checkout-api` [`release/service-all/v0.2.0`](https://github.com/arcadia-editions/orders-checkout-api/tree/release/service-all/v0.2.0) and the flow of `arcadia-editions-architecture` [`baseline/place-order-flow-5`](https://github.com/arcadia-editions/arcadia-editions-architecture/tree/baseline/place-order-flow-5). The specs keep evolving, and the code is not rebuilt from them.
+
 What the customer wants from an order, and how the system carries it out across the services.
 
 It holds what belongs to the orders domain and not to one service. A use case, an event model or a flow is here when its first command is one of a service of this domain.
